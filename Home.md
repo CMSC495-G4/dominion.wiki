@@ -1,1 +1,1 @@
-Welcome to the dominion wiki!
+This is an open-source implementation of the Dominion card game, playable by anyone with a web browser. 
