@@ -4,6 +4,7 @@
 
 GCP's free tier includes a f1-micro instance, which can be used to host the dominion web application or other personal projects. Here are the [details](https://cloud.google.com/free/):
 
+* 1 f1-micro instance per month (US regions only - Excluding Northern Virginia)
 * 30 GB of Standard persistent disk storage per month.
 * 5 GB of snapshot storage per month.
 * 1 GB egress from North America to other destinations per month (excluding Australia and China).
