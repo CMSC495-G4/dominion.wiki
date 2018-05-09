@@ -35,9 +35,12 @@ You may wish to access this instance directly from your machine without having t
 4. After changing your password, you may log out from your ssh session
 5. Next, you must determine the external ip address for your instance, which will be used to connect to it. On the instances page, click on your instance and scroll down until you see the **Network interfaces** section. Your external ip address should be shown in the table. 
 6. Finally, we are ready to connect to our instance. If you do not have an ssh client installed, now would be a good time to install [git-scm](https://git-scm.com/) which comes with an essential set of command line tools.
-7. In your command line, enter: **ssh _your_username_@_hostname_** where the hostname is the external ip address for your instance.
+7. In your command line, enter: **`ssh your_username@hostname`** where the hostname is the external ip address for your instance.
 8. If everything went well, you will be prompted to enter your password and log in.
 
 
 ## Installing Dependencies
-Dominion uses the Docker container engine, which is used to provide a portable deployment environment for the application. In order to run dominion, all we need to do is [install docker](https://docs.docker.com/install/linux/docker-ce/debian/) and run the [start script](https://github.com/CMSC495-G4/dominion/blob/master/deploy/run.sh). This script will build the application image and start it as a container.
+Dominion uses the Docker container engine, which is used to provide a portable deployment environment for the application. In order to run dominion, we will need to:
+* [Install Docker](https://docs.docker.com/install/linux/docker-ce/debian/)
+* Clone the dominion repository to our instance (eg: `git clone https://github.com/CMSC495-G4/dominion`)
+* Run the start script: `cd dominion && bash deploy/run.sh`
