@@ -40,4 +40,4 @@ You may wish to access this instance directly from your machine without having t
 
 
 ## Installing Dependencies
-Dominion uses the Docker container engine, which is used to provide a portable deployment environment for the application. In order to run dominion, all we need to do is [install docker](https://docs.docker.com/install/linux/docker-ce/debian/) and [start script](https://github.com/CMSC495-G4/dominion/blob/master/deploy/run.sh). This script will build the application image and start it as a container. 
+Dominion uses the Docker container engine, which is used to provide a portable deployment environment for the application. In order to run dominion, all we need to do is [install docker](https://docs.docker.com/install/linux/docker-ce/debian/) and run the [start script](https://github.com/CMSC495-G4/dominion/blob/master/deploy/run.sh). This script will build the application image and start it as a container.
