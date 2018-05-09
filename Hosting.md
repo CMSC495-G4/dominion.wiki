@@ -39,7 +39,7 @@ You may wish to access this instance directly from your machine without having t
 8. If everything went well, you will be prompted to enter your password and log in.
 
 
-## Installing Dependencies
+## Running Dominion
 Dominion uses the Docker container engine, which is used to provide a portable deployment environment for the application. In order to run dominion, we will need to:
 * [Install Docker](https://docs.docker.com/install/linux/docker-ce/debian/)
 * Clone the dominion repository to our instance (eg: `git clone https://github.com/CMSC495-G4/dominion`)
