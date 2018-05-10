@@ -1,6 +1,6 @@
 # Current Approach
 
-As of now, dominion-online is using the django-channels framework to manage two-way communications between the server and clients. Due to time constraints, our rules engine was re-written in javascript so that the game state could be computed on the front-end and passed between clients, using djang-channels as an intermediary. The goal is to have each client verify the other client's moves, so that cheating can be prevented. 
+As of now, dominion-online is using the django-channels framework to manage two-way communications between the server and clients. Due to time constraints, our rules engine was re-written in javascript so that the game state could be computed on the front-end and passed between clients using django-channels as an intermediary. The idea is to have each client verify each other's moves so that cheating can be prevented. 
 
 Unfortunately, this presents a huge security hole - because the entire state is stored on each client, it is possible to examine the browser process's memory in order to determine the entire state of the game (or even to change the state, giving unfair advantages to a player).
 
